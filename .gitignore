@@ -1,0 +1,10 @@
+# Office lock/temp files
+~$*
+*.tmp
+# CAD outputs and job data are not tracked
+*.CATPart
+*.CATDrawing
+*.dxf
+Record on CF Cutting*.xlsx
+# Node
+node_modules/

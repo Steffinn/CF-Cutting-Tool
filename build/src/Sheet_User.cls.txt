@@ -1,0 +1,6 @@
+' User sheet: redraw the preview whenever an input changes.
+Option Explicit
+
+Private Sub Worksheet_Change(ByVal Target As Range)
+    If Not Intersect(Target, ThisWorkbook.Names("CF_Inputs").RefersToRange) Is Nothing Then CF_Draw.Redraw
+End Sub

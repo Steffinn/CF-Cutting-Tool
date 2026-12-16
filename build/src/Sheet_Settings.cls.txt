@@ -1,0 +1,6 @@
+' Settings sheet: MinGap affects validation, so redraw when it changes.
+Option Explicit
+
+Private Sub Worksheet_Change(ByVal Target As Range)
+    If Not Intersect(Target, ThisWorkbook.Names("Set_MinGap").RefersToRange) Is Nothing Then CF_Draw.Redraw
+End Sub
